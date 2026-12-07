@@ -6,29 +6,34 @@ body {
     background-color: #f4f4f4;
 }
 
-.header{
-    background-color:darkgreen;
+.header {
+    background-color: darkgreen;
     color: white;
     padding: 5px;
     text-align: center;
     text-shadow: 3px 3px red;
 }
-.menu ul{
+
+.menu ul {
     list-style-type: none;
 }
-.menu ul a{
-    color:darkgreen;
+
+.menu ul a {
+    color: darkgreen;
     text-decoration: none;
     padding: 1%;
 }
-.menu ul a:hover{
-    background-color:darkgreen;
+
+.menu ul a:hover {
+    background-color: darkgreen;
     color: white;
 }
-.menu ul a li{
+
+.menu ul a li {
     display: inline;
 }
-h2{
+
+h2 {
     color: darkgreen;
     text-align: center;
 }
@@ -38,7 +43,7 @@ main {
     margin: 20px auto;
     padding: 20px;
     background-color: #fff;
-    box-shadow:0 0 10px  rgb(172, 169, 169);
+    box-shadow: 0 0 10px rgb(172, 169, 169);
 }
 
 section {
@@ -56,12 +61,12 @@ section p {
 }
 
 .contact-form label {
-    display:block;
+    display: block;
     margin-bottom: 5px;
     font-weight: bold;
 }
 
-.contact-form input, 
+.contact-form input,
 .contact-form textarea {
     width: 100%;
     padding: 10px;
@@ -70,17 +75,20 @@ section p {
     border-radius: 4px;
 }
 
-.footer{
+.footer {
     background-color: darkgreen;
     color: white;
     padding: 3px;
 }
-.footer p{
+
+.footer p {
     text-align: center;
 }
-.footer p a{
+
+.footer p a {
     color: lightblue;
 }
-.footer p a:hover{
+
+.footer p a:hover {
     text-decoration: none;
 }

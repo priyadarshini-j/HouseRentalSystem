@@ -1,133 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>House</title>
-    <link rel="stylesheet" href="house.css">
+    <title>Available Homes | House Rental System</title>
+    <link rel="stylesheet" href="app.css">
+    <script src="app.js" defer></script>
 </head>
-<body>
+
+<body data-page="listings">
     <header class="header">
         <div class="wrapper">
             <h1>HOUSE RENTAL SYSTEM</h1>
         </div>
-        
     </header>
-    <nav class="menu">
+    <nav class="menu" aria-label="Main navigation">
         <div class="wrapper">
             <ul>
-                <a href="index.html"><li>Home</li></a>
-                <a href="Login.html"><li>Log In</li></a>
-                <a href="house.html"><li>Houses</li></a>
-                <a href="aboutus.html"><li>About Us</li></a>
-                <a href="contact.html"><li>Contact Us</li></a>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="house.html">Homes</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="Login.html">Log In</a></li>
             </ul>
         </div>
     </nav>
-    <h2>Welcome To Our Home</h2>
-    <main>
-    <div class="main">
-        <div class="wrapper">
-            <div class="clearfix">
-                    
-                <div class="houses">
-                    <img src="./images/house01.jpg" />
-                    <span class="house-title">Priya House</span><br />
-                    <span class="house-added">Added Date:01-03-2020</span><br />
-                    <span class="house-location">Location: Chennai,India</span><br />
-                    <span class="house-amount">Amount: Rs.10L</span><br />
-                    <a href="book.html">
-                        <button type="button" class="btn-book" >Book House</button>
-                    </a>
-                </div>
-                <div class="houses">
-                    <img src="./images/house02.jpg" />
-                    <span class="house-title">Sara House</span><br />
-                    <span class="house-added">Added Date:01-03-2021</span><br />
-                    <span class="house-location">Location:Erode,India</span><br />
-                    <span class="house-amount">Amount: Rs.15L</span><br />
-                    <a href="book.html">
-                        <button type="button" class="btn-book" >Book House</button>
-                    </a>
-                </div>
-                
-                <div class="houses">
-                    <img src="./images/house03.jpg" />
-                    <span class="house-title">Raja House</span><br />
-                    <span class="house-added">Added Date:01-03-2022</span><br />
-                    <span class="house-location">Location:Chennai,India</span><br />
-                    <span class="house-amount">Amount: Rs.13L</span><br />
-                    <a href="book.html">
-                        <button type="button" class="btn-book" >Book House</button>
-                    </a>
-                </div>
-                
-                <div class="houses">
-                    <img src="./images/house01.jpg" />
-                    <span class="house-title">Mahatma House</span><br />
-                    <span class="house-added">Added Date:01-03-2023</span><br />
-                    <span class="house-location">Location: Theni,India</span><br />
-                    <span class="house-amount">Amount: Rs.15L</span><br />
-                    <a href="book.html">
-                        <button type="button" class="btn-book" >Book House</button>
-                    </a>
-                </div>
-                
-            </div>
-        
-            <div class="clearfix">
-                <div class="houses">
-                    <img src="./images/house02.jpg" />
-                    <span class="house-title">Queen Mary House</span><br />
-                    <span class="house-added">Added Date:01-03-2024</span><br />
-                    <span class="house-location">Location: Theni,India</span><br />
-                    <span class="house-amount">Amount: Rs.15L</span><br />
-                    <a href="book.html">
-                        <button type="button" class="btn-book" >Book House</button>
-                    </a>
-                </div>
-                
-                
-                <div class="houses">
-                    <img src="./images/house03.jpg" />
-                    <span class="house-title">Raman House</span><br />
-                    <span class="house-added">Added Date:01-03-2022</span><br />
-                    <span class="house-location">Location: Chennai,India</span><br />
-                    <span class="house-amount">Amount: Rs.20L</span><br />
-                    <a href="book.html">
-                        <button type="button" class="btn-book" >Book House</button>
-                    </a>
-                </div>
-                
-                <div class="houses">
-                    <img src="./images/house01.jpg" />
-                    <span class="house-title">Hari House</span><br />
-                    <span class="house-added">Added Date:01-03-2023</span><br />
-                    <span class="house-location">Location: Erode,India</span><br />
-                    <span class="house-amount">Amount: Rs.15L</span><br />
-                    <a href="book.html">
-                        <button type="button" class="btn-book" >Book House</button>
-                    </a>
-                </div>
-                <div class="houses">
-                    <img src="./images/house02.jpg" />
-                    <span class="house-title">Kumari House</span><br />
-                    <span class="house-added">Added Date:01-03-2024</span><br />
-                    <span class="house-location">Location: Theni,India</span><br />
-                    <span class="house-amount">Amount: Rs.15L</span><br />
-                    <a href="book.html">
-                        <button type="button" class="btn-book" >Book House</button>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </div>
+    <main class="page-shell">
+        <h1 class="page-title">Find your next home</h1>
+        <p class="page-intro">Explore available demo properties across Tamil Nadu.</p>
+        <section class="filter-panel" aria-label="Search and filter homes">
+            <div class="field"><label for="house-search">Search</label><input id="house-search" type="search"
+                    placeholder="Name, location, or type"></div>
+            <div class="field"><label for="location-filter">Location</label><select id="location-filter">
+                    <option value="">All locations</option>
+                    <option>Chennai</option>
+                    <option>Erode</option>
+                    <option>Theni</option>
+                </select></div>
+            <div class="field"><label for="type-filter">Property type</label><select id="type-filter">
+                    <option value="">All types</option>
+                    <option>Villa</option>
+                    <option>Independent House</option>
+                    <option>Apartment</option>
+                </select></div>
+            <div class="field"><label for="price-filter">Maximum price</label><select id="price-filter">
+                    <option value="">Any price</option>
+                    <option value="1200000">Up to Rs. 12 lakh</option>
+                    <option value="1500000">Up to Rs. 15 lakh</option>
+                    <option value="2000000">Up to Rs. 20 lakh</option>
+                </select></div>
+            <button class="button button-secondary" id="clear-filters" type="button">Clear filters</button>
+        </section>
+        <p id="listing-results" class="page-intro" aria-live="polite"></p>
+        <section id="property-grid" class="property-grid" aria-label="Available homes"></section>
     </main>
     <footer class="footer">
-        <div class="wrapper">
-            <p>&copy; <a href="https://www.ijsrp.org/research-paper-1114/ijsrp-p35101.pdf">House Rental System</a>. All rights reserved 2024.</p>
-        </div>
+        <p>&copy; House Rental System · Frontend demo</p>
     </footer>
-    
 </body>
+
 </html>

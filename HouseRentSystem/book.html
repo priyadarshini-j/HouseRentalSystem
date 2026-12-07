@@ -1,58 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Book</title>
-    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="book.css">
-    <script>
-        function lgn() {
-        cardName=document.forms["login"]["cardName"];
-        cardNumber=document.forms["login"]["cardNumber"];
-        cardCvv=document.forms["login"]["cardCvv"];
-        expiryDate=document.forms["login"]["expiryDate"];
-
-        if(cardName.value == "priyadharshini"&& cardNumber.value=="123456123456" && cardCvv.value=="123"&& expiryDate.value=="04/2024") {
-            window.location.href="Success.html";
-            return false;
-            
-        } else {
-            window.location.href="failure.html";
-            return false;
-        }
-        };
-
-
-
-    </script>
+    <title>Demo Payment | House Rental System</title>
+    <link rel="stylesheet" href="app.css">
+    <script src="app.js" defer></script>
 </head>
-<body>
-    <h1>Welcome To Our House</h1>
-    <main>
-        <h2>Payment</h2><br>
-    <form id="payment-form" class="payment-form" name="login" onsubmit="return lgn()">
-        <div class="form-field">
-            <label>Name on Card</label>
-            <input type="text" id="cardName" name="cardName" placeholder="Enter Name" required/>
-        </div><br>
-        <div class="form-field">
-            <label>Card Number</label>
-            <input type="text" id="cardNumber" name="cardNumber" placeholder="0000-0000-0000" required/>
-        </div><br>
 
-        <div class="payment-form-group-field">
-            <div class="form-field">
-                <label>CVV</label>
-                <input type="password" id="cardCvv" name="cardCvv" placeholder="CVV" required/>
-            </div><br>
-            <div class="form-field expiry-field">
-                <label>Expiry Date</label>
-                <input type="text" id="expiryDate" placeholder="MM/YYYY" name="expiryDate" required/>
-            </div><br>
+<body>
+    <header class="header">
+        <div class="wrapper">
+            <h1>HOUSE RENTAL SYSTEM</h1>
         </div>
-        <a href="Success.html"> <button type="submit" class="btn btn-success">Pay Now</button></a>
-    </form>
+    </header>
+    <nav class="menu" aria-label="Main navigation">
+        <div class="wrapper">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="house.html">Homes</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="Login.html">Log In</a></li>
+            </ul>
+        </div>
+    </nav>
+    <main class="page-shell">
+        <h1 class="page-title">Demo checkout</h1>
+        <p class="page-intro">Review your selected home and choose a simulated payment method.</p>
+        <div class="payment-layout">
+            <section class="payment-card" aria-label="Selected property">
+                <div id="payment-summary" class="payment-summary"></div>
+                <div class="payment-total"><span>Total</span><span id="payment-total">--</span></div>
+                <p class="demo-note">This is a frontend demonstration only. No real payment is processed or money
+                    transferred.</p>
+            </section>
+            <form id="payment-form" class="payment-card">
+                <h2>Payment details</h2>
+                <p id="payment-message" class="form-message" role="alert" hidden></p>
+                <div class="field"><label for="payment-method">Payment method</label><select id="payment-method"
+                        name="paymentMethod" required>
+                        <option>UPI</option>
+                        <option>Credit Card</option>
+                        <option>Debit Card</option>
+                        <option>Net Banking</option>
+                    </select></div>
+                <div id="payment-method-fields"></div>
+                <div class="field" style="margin-top:16px"><label for="demo-outcome">Demo result</label><select
+                        id="demo-outcome" name="demoOutcome" required>
+                        <option value="success">Simulate successful payment</option>
+                        <option value="failure">Simulate declined payment</option>
+                    </select></div>
+                <p class="form-note">Choose a result to test both confirmation and failure flows. Enter placeholder
+                    details only.</p>
+                <button class="button button-primary" id="pay-now" type="submit">Pay Now</button>
+            </form>
+        </div>
     </main>
+    <footer class="footer">
+        <p>&copy; House Rental System · Frontend demo</p>
+    </footer>
 </body>
+
 </html>

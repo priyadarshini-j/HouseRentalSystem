@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | House Rental System</title>
+    <link rel="stylesheet" href="app.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+    <header class="header">
+        <div class="wrapper">
+            <h1>HOUSE RENTAL SYSTEM</h1>
+        </div>
+    </header>
+    <nav class="menu" aria-label="Main navigation">
+        <div class="wrapper">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="house.html">Homes</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="Login.html">Log In</a></li>
+            </ul>
+        </div>
+    </nav>
+    <main class="page-shell">
+        <h1 class="page-title">My Profile</h1>
+        <p class="page-intro">Welcome, <strong id="profile-name">there</strong>.</p>
+        <form id="profile-form" class="form-card">
+            <p id="profile-message" class="form-message" role="status" hidden></p>
+            <div class="field"><label for="profile-full-name">Full name</label><input id="profile-full-name"
+                    name="fullName" type="text" minlength="2" required></div>
+            <div class="field"><label for="profile-email">Email address</label><input id="profile-email" name="email"
+                    type="email" readonly></div>
+            <div class="field"><label for="profile-phone">Phone number</label><input id="profile-phone" name="phone"
+                    type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" required></div>
+            <button class="button button-primary" type="submit">Save Profile</button>
+            <p class="form-note">Demo profile information is stored in this browser.</p>
+        </form>
+    </main>
+    <footer class="footer">
+        <p>&copy; House Rental System · Frontend demo</p>
+    </footer>
+</body>
+
+</html>
